@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": 1756588166480,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68325818368,
+    "memoryFree": 69113135104,
+    "memoryUsagePercent": 49.71357583999634,
+    "memoryEfficiency": 50.28642416000366,
+    "cpuCount": 16,
+    "cpuLoad": 0.319915771484375,
+    "platform": "darwin",
+    "uptime": 364345
+  },
+  {
+    "timestamp": 1756588196481,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68627922944,
+    "memoryFree": 68811030528,
+    "memoryUsagePercent": 49.93338584899902,
+    "memoryEfficiency": 50.06661415100098,
+    "cpuCount": 16,
+    "cpuLoad": 0.305084228515625,
+    "platform": "darwin",
+    "uptime": 364375
+  },
+  {
+    "timestamp": 1756588226482,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68359913472,
+    "memoryFree": 69079040000,
+    "memoryUsagePercent": 49.738383293151855,
+    "memoryEfficiency": 50.261616706848145,
+    "cpuCount": 16,
+    "cpuLoad": 0.23406982421875,
+    "platform": "darwin",
+    "uptime": 364405
+  },
+  {
+    "timestamp": 1756588256483,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68729962496,
+    "memoryFree": 68708990976,
+    "memoryUsagePercent": 50.00762939453125,
+    "memoryEfficiency": 49.99237060546875,
+    "cpuCount": 16,
+    "cpuLoad": 0.195953369140625,
+    "platform": "darwin",
+    "uptime": 364435
+  },
+  {
+    "timestamp": 1756588286485,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68322918400,
+    "memoryFree": 69116035072,
+    "memoryUsagePercent": 49.71146583557129,
+    "memoryEfficiency": 50.28853416442871,
+    "cpuCount": 16,
+    "cpuLoad": 0.16693115234375,
+    "platform": "darwin",
+    "uptime": 364465
+  },
+  {
+    "timestamp": 1756588316484,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68354342912,
+    "memoryFree": 69084610560,
+    "memoryUsagePercent": 49.73433017730713,
+    "memoryEfficiency": 50.26566982269287,
+    "cpuCount": 16,
+    "cpuLoad": 0.183502197265625,
+    "platform": "darwin",
+    "uptime": 364495
+  },
+  {
+    "timestamp": 1756588346486,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68733239296,
+    "memoryFree": 68705714176,
+    "memoryUsagePercent": 50.010013580322266,
+    "memoryEfficiency": 49.989986419677734,
+    "cpuCount": 16,
+    "cpuLoad": 0.23980712890625,
+    "platform": "darwin",
+    "uptime": 364525
+  },
+  {
+    "timestamp": 1756588376487,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68621254656,
+    "memoryFree": 68817698816,
+    "memoryUsagePercent": 49.92853403091431,
+    "memoryEfficiency": 50.07146596908569,
+    "cpuCount": 16,
+    "cpuLoad": 0.191925048828125,
+    "platform": "darwin",
+    "uptime": 364555
+  },
+  {
+    "timestamp": 1756588406488,
+    "memoryTotal": 137438953472,
+    "memoryUsed": 68797775872,
+    "memoryFree": 68641177600,
+    "memoryUsagePercent": 50.05697011947632,
+    "memoryEfficiency": 49.94302988052368,
+    "cpuCount": 16,
+    "cpuLoad": 0.156829833984375,
+    "platform": "darwin",
+    "uptime": 364585
+  }
+]
